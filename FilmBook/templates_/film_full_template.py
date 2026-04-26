@@ -36,6 +36,5 @@ class ActorFullTemplate:
             f"\n{SEP}\n"
             f"  ACTOR: {actor.name}\n"
             f"  Role : {actor.role}\n"
-            f"  ID   : {actor.id}\n"
         )
 
